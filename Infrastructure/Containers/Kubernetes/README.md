@@ -5,4 +5,10 @@
 - [🏠️ Home](../../../README.md)
 - [⤴️ Up](../README.md)
 
-Kubernetes
+## What is Kubernetes?
+
+## How do I use Kubernetes?
+
+## Why Kubernetes?
+
+## Resources
